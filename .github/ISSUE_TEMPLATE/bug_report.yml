@@ -1,0 +1,57 @@
+name: 🐞 Bug report
+description: Something converts incorrectly, crashes the app, or doesn't paste into Webflow.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug! A small, self-contained HTML/CSS reproduction is the single most helpful thing you can include.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug. What did you do, what did you expect, what actually happened?
+      placeholder: I pasted a `<form>` with a checkbox and the checkbox lost its label after pasting into Webflow…
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro-html
+    attributes:
+      label: Minimal HTML / CSS / JS to reproduce
+      description: The smallest snippet that still shows the bug. Please don't paste your whole site.
+      render: html
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-output
+    attributes:
+      label: Actual converter output / Webflow result
+      description: Paste the relevant slice of the generated XscpData JSON, or describe what appeared in Webflow Designer.
+      render: json
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS
+      placeholder: Chrome 130 on macOS 15
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: FlowConvert version / commit
+      description: From the footer of the live site, or `git rev-parse --short HEAD` if running locally.
+      placeholder: v4.5.0
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow this project's [Code of Conduct](../../CODE_OF_CONDUCT.md).
+          required: true

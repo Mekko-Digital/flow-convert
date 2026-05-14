@@ -1,0 +1,43 @@
+name: ✨ Feature request
+description: Suggest a new conversion rule, node type, or UI improvement.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem you're trying to solve?
+      description: Describe the real-world workflow that's painful today.
+      placeholder: When I paste a CSS grid with named template areas, the area names get dropped…
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How you'd like FlowConvert to behave instead. Sketches, pseudo-code, or input/output examples welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered
+      description: Other tools, manual workarounds, or shapes of the API you considered.
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: I'm willing to send a PR for this.
+        - label: This is a breaking change to converter output.
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow this project's [Code of Conduct](../../CODE_OF_CONDUCT.md).
+          required: true
