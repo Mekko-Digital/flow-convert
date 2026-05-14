@@ -6,3 +6,12 @@ contact_links:
   - name: 🏢 Mekko Digital
     url: https://mekkodigital.com
     about: Need help shipping a Webflow site? Talk to the team behind FlowConvert.
+  - name: 👤 Tayyab Ul Islam (maintainer)
+    url: https://github.com/tayyabulislam16
+    about: Reach out on GitHub, or via LinkedIn (linkedin.com/in/tayyabulislam16), X (@tayyabulislam16), Upwork, or WhatsApp (+92 306 0282032).
+  - name: 👤 Hamza Zafar (maintainer)
+    url: https://github.com/thehamzazafar
+    about: Reach out on GitHub, or via LinkedIn (linkedin.com/in/thehamzazafar), X (@thehamzazafar), Upwork, or WhatsApp (+92 314 8023751).
+  - name: 🔒 Security disclosure
+    url: https://github.com/mekko-digital/flow-convert/blob/main/SECURITY.md
+    about: Found a vulnerability? Please follow private disclosure in SECURITY.md — do not open a public issue.
