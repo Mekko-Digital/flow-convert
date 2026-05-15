@@ -132,7 +132,8 @@ This format (`@webflow/XscpData`) is **not officially documented by Webflow**. E
 
 Built and open-sourced by the team at **[Mekko Digital](https://mekkodigital.com)** — a small studio that ships fast Webflow & Fullstack MVP solutions and tools. If FlowConvert saves you a day of rebuilding, [say hi](https://mekkodigital.com).
 
-Live Demo Link -> **[Mekko Tools](https://mekko.tools/flowconvert)**
+Check out our other free tools at **[Mekko Tools](https://mekko.tools/)**.
+Tool is hosted live at **[Flow Convert](https://mekko.tools/flowconvert)**.
 
 **Tayyab Ul Islam**
 
